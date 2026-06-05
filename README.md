@@ -1,4 +1,4 @@
-# 👋 Hi, I'm Muhammet (LordMs)
+# 👋 Hi, I'm Muhammet
 
 ### Cybersecurity Researcher | Offensive Security Enthusiast | Software Developer
 
