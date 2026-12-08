@@ -10,6 +10,8 @@ dönüştürüyorum.
 Amacım yalnızca güvenlik araçlarını kullanmak değil; bu araçların ve hedef sistemlerin iç işleyişini
 anlamak, bulguları doğru bağlamlandırmak ve kendi güvenli çözümlerimi geliştirmektir.
 
+🌐 [lordms.net](https://lordms.net) · 📸 [@lordms.dev](https://www.instagram.com/lordms.dev/) · 📚 [PortSwigger Türkçe notlar](https://lordms.net/tr/portswigger/)
+
 ---
 
 ## 🎯 Çalışma alanlarım
@@ -40,26 +42,39 @@ statik analizden, paketleme kontrollerinden ve çok sürümlü GitHub Actions i�
 
 | Proje | Açıklama | Odak |
 | --- | --- | --- |
+| [TenantLens](https://github.com/Muhammet0-1/TenantLens) | Hesap × kaynak izin matrisiyle, kanıta dayalı API yetkilendirme (IDOR/BOLA) testleri; yerel React paneli | API güvenliği |
+| [ReleaseGate](https://github.com/Muhammet0-1/ReleaseGate) | İmzalı OCI imajını çalışan Docker konteynerine bağlayan, Sigstore doğrulamalı sürüm kabul kapısı | Tedarik zinciri güvenliği |
+| [OpenAPIAuthDrift](https://github.com/Muhammet0-1/OpenAPIAuthDrift) | İki OpenAPI şeması arasında zayıflayan kimlik doğrulama şartlarını yakalayan CLI ve GitHub Action | API güvenliği · CI |
 | [LordMs-Recon](https://github.com/Muhammet0-1/LordMs-Recon) | Yetkili hedeflerde alt alan adı keşfi, HTTP doğrulama, açıklanabilir önceliklendirme ve raporlama | Bug bounty · Recon |
 | [AWS-DNS-Sentinel](https://github.com/Muhammet0-1/AWS-DNS-Sentinel) | Route 53 kayıtlarını sürümlü baseline ile karşılaştıran, varsayılan olarak salt okunur DNS drift denetleyicisi | AWS · DNS güvenliği |
-| [NetSentry-IDS](https://github.com/Muhammet0-1/NetSentry-IDS) | SYN yoğunluğu ve hedef port çeşitliliğinden savunma amaçlı ağ sinyalleri üreten IDS laboratuvarı | Ağ güvenliği · IDS |
-| [RansomWatch](https://github.com/Muhammet0-1/RansomWatch) | Özel bir yerel dizindeki canary dosyalarının bütünlüğünü güvenli biçimde izleyen uç nokta laboratuvarı | Savunma · Dosya bütünlüğü |
-| [IronGate](https://github.com/Muhammet0-1/IronGate) | Yalnız localhost üzerinde çalışan Modbus/TCP ve ICS/SCADA süreç izleme laboratuvarı | ICS/SCADA · Modbus |
-| [CTF Virus Lab](https://github.com/Muhammet0-1/CTF-Virus-Program-) | Örnekleri çalıştırmadan statik triage, IOC çıkarımı, sentetik olay replay'i ve STIX/SARIF raporlaması | Malware analizi · DFIR |
-| [VulnScannerLite](https://github.com/Muhammet0-1/VulnScannerLite) | DNS çözümlemesini sabitleyen, sınırlandırılmış ve güvenli varsayılanlara sahip HTTP güvenlik denetleyicisi | Web güvenliği |
-| [Simple Port Scanner](https://github.com/Muhammet0-1/simple-port-scanner) | Yetki kapıları, sabit DNS çözümü ve kaynak sınırları içeren TCP connect tarayıcısı | Ağ keşfi |
-| [CTFKit](https://github.com/Muhammet0-1/ctf_automation) | Yetkili CTF laboratuvarları için sınırlı tarama, tek geçişli decoder ve salt okunur dosya analizi | CTF · Otomasyon |
-| [CTF Payload Studio](https://github.com/Muhammet0-1/CTF-Payload-Studio) | Kısa metinleri çalıştırmadan dönüştüren, karşılaştıran ve savunma bağlamında analiz eden çevrimdışı laboratuvar | Güvenli analiz |
-| [Dedektif](https://github.com/Muhammet0-1/dedektif) | Kamusal profil uç noktalarında sınırlı kullanıcı adı kontrolü yapan CLI ve PyQt5 OSINT istemcisi | OSINT |
-| [Sports Data Parser](https://github.com/Muhammet0-1/Sports-Data-Parser-PoC) | C11, UTF-8 doğrulama, taşma kontrolleri, sıkılaştırılmış derleme ve sanitizer testleri için bellek güvenliği laboratuvarı | C · Bellek güvenliği |
+
+### 📚 Öğrenme ve eğitim
+
+| Proje | Açıklama |
+| --- | --- |
+| [PortSwigger Türkçe Notlar](https://github.com/Muhammet0-1/PortSwigger-Turkce-Notlar) | Web güvenliğine Türkçe başlangıç yolu: 887 not, lab rehberleri ve kaynak bağlantıları |
+| [Web Güvenlik Lablari](https://github.com/Muhammet0-1/web-guvenlik-lablari) | CORS ve cache izolasyonunu gerçek tarayıcı davranışıyla gösteren, yalnız localhost'ta çalışan lablar |
+| [CTF Malware Lab](https://github.com/Muhammet0-1/ctf-malware-lab) | Örnekleri çalıştırmadan statik triage, IOC çıkarımı, sentetik olay replay'i ve STIX/SARIF raporlaması |
+| [C Memory Safety Lab](https://github.com/Muhammet0-1/c-memory-safety-lab) | C11 ayrıştırma, UTF-8 doğrulama, sıkılaştırılmış derleme ve sanitizer testleri |
+| [IronGate](https://github.com/Muhammet0-1/IronGate) | Yalnız localhost'ta çalışan Modbus/TCP ve ICS/SCADA süreç izleme laboratuvarı |
+
+### 🛡️ Savunma ve araçlar
+
+| Proje | Açıklama |
+| --- | --- |
+| [LordMS DevTools](https://github.com/Muhammet0-1/lordms-devtools) | Yayın, dağıtım ve yedek öncesi 8 küçük, çevrimdışı, salt okunur kontrol aracı |
+| [NetSentry-IDS](https://github.com/Muhammet0-1/NetSentry-IDS) | SYN yoğunluğu ve port çeşitliliğinden savunma amaçlı ağ sinyalleri üreten IDS laboratuvarı |
+| [RansomWatch](https://github.com/Muhammet0-1/RansomWatch) | Yerel canary dosyalarının bütünlüğünü izleyen uç nokta laboratuvarı |
+| [VulnScannerLite](https://github.com/Muhammet0-1/VulnScannerLite) | DNS çözümlemesini sabitleyen, sınırlandırılmış HTTP güvenlik denetleyicisi |
+| [CTFKit](https://github.com/Muhammet0-1/ctf_automation) · [CTF Payload Studio](https://github.com/Muhammet0-1/CTF-Payload-Studio) | Yetkili CTF labları için sınırlı tarama, decoder ve çevrimdışı metin analizi |
 
 ---
 
 ## 🛠️ Teknolojiler ve araçlar
 
-- **Programlama:** Python · C · C++ · Bash
-- **Platformlar:** Linux · Git · GitHub Actions · AWS
-- **Güvenlik:** Nmap · Wireshark · Burp Suite · Nuclei · Scapy · Modbus/TCP
+- **Programlama:** Python · C · C++ · JavaScript/Node.js · Bash
+- **Platformlar:** Linux · Git · GitHub Actions · Docker · AWS · Cloudflare
+- **Güvenlik:** Nmap · Wireshark · Burp Suite · Nuclei · Scapy · Modbus/TCP · Sigstore/SLSA · OpenAPI
 - **Kalite:** Pytest · unittest · Ruff · mypy · ASan/UBSan · GCC/Clang
 
 ---
